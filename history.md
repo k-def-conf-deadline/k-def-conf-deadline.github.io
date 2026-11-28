@@ -90,3 +90,31 @@
 |---|---|
 | `js/main.js` | `renderCountdowns`를 컨퍼런스 단위 렌더링으로 재작성; `getConferenceInfo`, `renderConferenceCard` 함수 추가; 미사용 `getStatusColor` 제거 |
 | `css/style.css` | `.deadline-list`, `.deadline-item`, `.deadline-passed`, `.countdown-label` 스타일 추가; 미사용 `.deadline-type`, `.deadline-datetime` 제거; 카드 `align-items`를 `flex-start`로 변경 |
+
+---
+
+## 2026-11-28 — Updated 2027 Conference Deadlines
+
+### What was done
+- **Updated upcoming deadlines** with 2027 conferences through comprehensive web search
+- Added 4 new conferences for 2027 (all previous 2026 deadlines had passed as of Nov 28, 2026)
+- Kept previous 2026 conferences at the bottom of the list as requested
+- Updated `lastUpdated` field to current date
+
+### Conferences added for 2027
+| ID | Conference | Dates | Key Deadline |
+|---|---|---|---|
+| `ndss-2027` | NDSS Symposium (Network Security) | Mar 22-26, 2027 | Paper submission (Fall cycle): Aug 15, 2026 (passed) |
+| `iccscps-2027` | Cyber Security of Cyber Physical Systems | Apr 17-18, 2027 | Final submission: Dec 24, 2026 |
+| `typhooncon-2027` | TyphoonCon Seoul (Security) | May 27-28, 2027 | Talk submission: Mar 1, 2027 |
+| `adex-2027` | Seoul ADEX (Aerospace & Defense Exhibition) | Oct 19-24, 2027 | Exhibition registration: ~Jun 30, 2027 (TBD) |
+
+### Files modified
+| File | Changes |
+|---|---|
+| `data/conferences.json` | Added 4 new 2027 conferences; updated `lastUpdated` to "2026-11-28"; kept KDSA 2026 and ADD Symposium 2026 for reference |
+
+### Search findings
+- **KIMST 2027** (Korea Military Science Technology Society): No 2027 schedule announced yet; 2026 conference was held June 10-12 in Jeju
+- **Korean defense conferences**: Most major Korean defense academic conferences haven't announced 2027 schedules yet
+- **Alternative sources**: Found international cybersecurity and defense-tech conferences held in Seoul/Korea with relevance to defense sector

@@ -1,6 +1,76 @@
 {
-  "lastUpdated": "2026-03-10",
+  "lastUpdated": "2026-11-28",
   "conferences": [
+    {
+      "id": "ndss-2027",
+      "name": "NDSS 2027",
+      "fullName": "Network and Distributed System Security Symposium 2027",
+      "description": "Premier forum for presenting cutting-edge research on network and distributed system security, with strong focus on defense applications.",
+      "url": "https://www.ndss-symposium.org/",
+      "downloadUrl": "https://www.ndss-symposium.org/ndss2027/",
+      "location": "Seoul, South Korea",
+      "dates": "2027-03-22 ~ 2027-03-26",
+      "deadlines": [
+        {
+          "type": "Paper Submission (Fall Cycle)",
+          "date": "2026-08-15T23:59:00+09:00",
+          "note": "Passed"
+        }
+      ],
+      "acceptedPapers": []
+    },
+    {
+      "id": "iccscps-2027",
+      "name": "ICCSCPS 2027",
+      "fullName": "International Conference on Cyber Security of Cyber Physical Systems 2027",
+      "description": "Conference on cybersecurity for defense-critical cyber-physical systems, including autonomous systems and critical infrastructure.",
+      "url": "https://conferenceindex.org/event/international-conference-on-cyber-security-of-cyber-physical-systems-iccscps-2027-april-seoul-kr",
+      "downloadUrl": "",
+      "location": "Seoul, South Korea",
+      "dates": "2027-04-17 ~ 2027-04-18",
+      "deadlines": [
+        {
+          "type": "Final Paper Submission",
+          "date": "2026-12-24T23:59:00+09:00"
+        }
+      ],
+      "acceptedPapers": []
+    },
+    {
+      "id": "typhooncon-2027",
+      "name": "TyphoonCon 2027",
+      "fullName": "TyphoonCon Seoul 2027 - Security Conference",
+      "description": "Security conference covering cybersecurity, information security, and defense-related security technologies. Talks in English or Korean.",
+      "url": "https://typhooncon.com/",
+      "downloadUrl": "https://typhooncon.com/call-for-papers-2027/",
+      "location": "Seoul, South Korea",
+      "dates": "2027-05-27 ~ 2027-05-28",
+      "deadlines": [
+        {
+          "type": "Talk Submission",
+          "date": "2027-03-01T08:00:00+09:00"
+        }
+      ],
+      "acceptedPapers": []
+    },
+    {
+      "id": "adex-2027",
+      "name": "Seoul ADEX 2027",
+      "fullName": "Seoul International Aerospace & Defense Exhibition 2027",
+      "description": "Largest aerospace and defense exhibition in Northeast Asia, showcasing unmanned systems, AI weapons, space tech, and defense technologies.",
+      "url": "https://www.seouladex.com/",
+      "downloadUrl": "",
+      "location": "Seoul Air Base, Seongnam & KINTEX, Goyang, South Korea",
+      "dates": "2027-10-19 ~ 2027-10-24",
+      "deadlines": [
+        {
+          "type": "Exhibition Registration",
+          "date": "2027-06-30T23:59:00+09:00",
+          "note": "Expected deadline (TBD)"
+        }
+      ],
+      "acceptedPapers": []
+    },
     {
       "id": "kdsa-2026",
       "name": "KDSA 2026",
