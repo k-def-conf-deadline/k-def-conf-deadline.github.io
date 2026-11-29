@@ -1,85 +1,122 @@
 const CONFERENCE_DATA = {
-  "lastUpdated": "2026-04-12",
+  "lastUpdated": "2026-11-28",
   "conferences": [
     {
-      "id": "ksie-spring-2026",
-      "name": "KSIE 2026 춘계",
-      "fullName": "한국산업경영시스템학회 2026 춘계학술대회",
-      "description": "산업공학 및 경영시스템 분야의 최신 연구를 발표하는 춘계 학술대회.",
-      "url": "https://www.ksie.or.kr/board01/view.php?idx=1775&page=1&search=&find=",
-      "downloadUrl": "",
-      "location": "TBD",
-      "dates": "TBD",
+      "id": "ndss-2027",
+      "name": "NDSS 2027",
+      "fullName": "Network and Distributed System Security Symposium 2027",
+      "description": "Premier forum for presenting cutting-edge research on network and distributed system security, with strong focus on defense applications.",
+      "url": "https://www.ndss-symposium.org/",
+      "downloadUrl": "https://www.ndss-symposium.org/ndss2027/",
+      "location": "Seoul, South Korea",
+      "dates": "2027-03-22 ~ 2027-03-26",
       "deadlines": [
         {
-          "type": "논문초록마감 (포스터발표 포함)",
-          "date": "2026-04-15T23:59:00+09:00"
-        },
+          "type": "Paper Submission (Fall Cycle)",
+          "date": "2026-08-15T23:59:00+09:00",
+          "note": "Passed"
+        }
+      ],
+      "acceptedPapers": []
+    },
+    {
+      "id": "iccscps-2027",
+      "name": "ICCSCPS 2027",
+      "fullName": "International Conference on Cyber Security of Cyber Physical Systems 2027",
+      "description": "Conference on cybersecurity for defense-critical cyber-physical systems, including autonomous systems and critical infrastructure.",
+      "url": "https://conferenceindex.org/event/international-conference-on-cyber-security-of-cyber-physical-systems-iccscps-2027-april-seoul-kr",
+      "downloadUrl": "",
+      "location": "Seoul, South Korea",
+      "dates": "2027-04-17 ~ 2027-04-18",
+      "deadlines": [
         {
-          "type": "논문원고마감 (Full Paper 또는 PPT 발표자료)",
-          "date": "2026-05-08T23:59:00+09:00"
-        },
+          "type": "Final Paper Submission",
+          "date": "2026-12-24T23:59:00+09:00"
+        }
+      ],
+      "acceptedPapers": []
+    },
+    {
+      "id": "typhooncon-2027",
+      "name": "TyphoonCon 2027",
+      "fullName": "TyphoonCon Seoul 2027 - Security Conference",
+      "description": "Security conference covering cybersecurity, information security, and defense-related security technologies. Talks in English or Korean.",
+      "url": "https://typhooncon.com/",
+      "downloadUrl": "https://typhooncon.com/call-for-papers-2027/",
+      "location": "Seoul, South Korea",
+      "dates": "2027-05-27 ~ 2027-05-28",
+      "deadlines": [
         {
-          "type": "포스터발표 자료제출 마감",
-          "date": "2026-05-08T23:59:00+09:00"
-        },
+          "type": "Talk Submission",
+          "date": "2027-03-01T08:00:00+09:00"
+        }
+      ],
+      "acceptedPapers": []
+    },
+    {
+      "id": "adex-2027",
+      "name": "Seoul ADEX 2027",
+      "fullName": "Seoul International Aerospace & Defense Exhibition 2027",
+      "description": "Largest aerospace and defense exhibition in Northeast Asia, showcasing unmanned systems, AI weapons, space tech, and defense technologies.",
+      "url": "https://www.seouladex.com/",
+      "downloadUrl": "",
+      "location": "Seoul Air Base, Seongnam & KINTEX, Goyang, South Korea",
+      "dates": "2027-10-19 ~ 2027-10-24",
+      "deadlines": [
         {
-          "type": "사전등록마감",
+          "type": "Exhibition Registration",
+          "date": "2027-06-30T23:59:00+09:00",
+          "note": "Expected deadline (TBD)"
+        }
+      ],
+      "acceptedPapers": []
+    },
+    {
+      "id": "kdsa-2026",
+      "name": "KDSA 2026",
+      "fullName": "Korea Defense Science & Technology Annual Conference 2026",
+      "description": "Annual conference covering defense systems, cybersecurity, and emerging technologies in the Korean defense sector.",
+      "url": "https://example.com/kdsa2026",
+      "downloadUrl": "https://example.com/kdsa2026/cfp.pdf",
+      "location": "Seoul, South Korea",
+      "dates": "2026-09-15 ~ 2026-09-17",
+      "deadlines": [
+        {
+          "type": "Abstract Registration",
           "date": "2026-05-15T23:59:00+09:00"
+        },
+        {
+          "type": "Paper Submission",
+          "date": "2026-06-01T23:59:00+09:00"
+        },
+        {
+          "type": "Notification",
+          "date": "2026-07-15T23:59:00+09:00"
+        },
+        {
+          "type": "Camera Ready",
+          "date": "2026-08-01T23:59:00+09:00"
         }
       ],
       "acceptedPapers": []
     },
     {
-      "id": "korms-kiie-spring-2026",
-      "name": "KORMS/KIIE 2026 춘계",
-      "fullName": "한국경영과학회·대한산업공학회 2026 춘계공동학술대회",
-      "description": "경영과학·산업공학·시뮬레이션 분야 춘계 공동 학술대회 (경주 화백컨벤션센터).",
-      "url": "https://korms.or.kr/homepage/custom/springconf_2026",
-      "downloadUrl": "",
-      "location": "경주 화백컨벤션센터",
-      "dates": "2026-06-04 ~ 2026-06-05",
+      "id": "add-2026",
+      "name": "ADD Symposium 2026",
+      "fullName": "Agency for Defense Development Annual Symposium 2026",
+      "description": "Symposium on advanced defense technologies including AI, autonomous systems, and cyber defense.",
+      "url": "https://example.com/add2026",
+      "downloadUrl": "https://example.com/add2026/cfp.pdf",
+      "location": "Daejeon, South Korea",
+      "dates": "2026-11-10 ~ 2026-11-12",
       "deadlines": [
         {
-          "type": "논문 초록(발표신청) 마감",
-          "date": "2026-04-15T23:59:00+09:00"
+          "type": "Paper Submission",
+          "date": "2026-07-20T23:59:00+09:00"
         },
         {
-          "type": "특별세션 및 튜토리얼 신청 마감",
-          "date": "2026-04-22T23:59:00+09:00"
-        },
-        {
-          "type": "논문 전문(PDF) 또는 발표자료(PPT) 제출 마감",
-          "date": "2026-04-30T23:59:00+09:00"
-        }
-      ],
-      "acceptedPapers": []
-    },
-    {
-      "id": "kimst-2026",
-      "name": "KIMST 2026",
-      "fullName": "한국군사과학기술학회 2026 종합학술대회",
-      "description": "국방과학기술 분야 연구 성과를 발표하고 교류하는 종합 학술대회.",
-      "url": "http://conference.kimst.or.kr/?event=15",
-      "downloadUrl": "",
-      "location": "TBD",
-      "dates": "TBD",
-      "deadlines": [
-        {
-          "type": "논문발표 신청 마감",
-          "date": "2026-04-20T23:59:00+09:00"
-        },
-        {
-          "type": "발표논문 접수 마감",
-          "date": "2026-05-11T23:59:00+09:00"
-        },
-        {
-          "type": "사전 등록 마감",
-          "date": "2026-05-18T23:59:00+09:00"
-        },
-        {
-          "type": "전시·광고신청 마감",
-          "date": "2026-05-18T23:59:00+09:00"
+          "type": "Notification",
+          "date": "2026-09-01T23:59:00+09:00"
         }
       ],
       "acceptedPapers": []

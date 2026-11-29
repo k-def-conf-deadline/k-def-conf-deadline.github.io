@@ -1,5 +1,22 @@
 # Work History
 
+## 2026-11-29 — Updated conferences.js with Latest Data
+
+### What was done
+- Fixed the issue where the website was displaying outdated conference data from `conferences.js` (last updated 2026-04-12)
+- Updated `conferences.js` to match the latest data from `conferences.json` (2026-11-28)
+- Now showing current 2027 conferences: NDSS 2027, ICCSCPS 2027, TyphoonCon 2027, Seoul ADEX 2027
+
+### Files modified
+| File | Changes |
+|---|---|
+| `data/conferences.js` | Updated conference data from 2026-04-12 to 2026-11-28 version, synchronized with conferences.json |
+
+### Key decisions
+- Maintained the existing JavaScript variable format (`const CONFERENCE_DATA = { ... }`) to keep compatibility with `main.js`
+- conferences.json remains as the source of truth for data updates
+- Both files now contain identical conference information
+
 ## 2026-03-10 — Initial Homepage Implementation
 
 ### What was done
